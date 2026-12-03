@@ -47,7 +47,7 @@ $values = array(
 <main class="site-main wie">
 
 	<!-- Hero -->
-	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'home/Golden Wheat in Sunlit Bokeh.png' ); ?>');">
+	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'home/Golden Wheat in Sunlit Bokeh.webp' ); ?>');">
 		<div class="wie-hero__inner">
 			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>LEER ONS KEN</p>
 			<h1 class="wie-hero__title">WIE IS ONS?</h1>
@@ -73,19 +73,19 @@ $values = array(
 			<p class="invite"><strong>Elke Sondag om 09:30</strong> is daar ’n diens in Kuruman. Kom soos jy gemaklik voel. Ons bid dat jy God se liefde sal ervaar en dat die Heilige Gees jou lewe sal verander.</p>
 		</div>
 		<figure class="photo photo--tall">
-			<img src="<?php echo $img( '1.jpg' ); ?>" alt="Ons pastoor wat die Woord bedien" width="1638" height="2048" loading="lazy">
+			<img src="<?php echo $img( '1.webp' ); ?>" alt="Ons pastoor wat die Woord bedien" width="1638" height="2048" loading="lazy">
 		</figure>
 	</section>
 
 	<!-- Wide photo strip -->
 	<figure class="photo photo--wide">
-		<img src="<?php echo $img( '2.jpg' ); ?>" alt="Die gemeente luister na die Woord" width="2048" height="1073" loading="lazy">
+		<img src="<?php echo $img( '2.webp' ); ?>" alt="Die gemeente luister na die Woord" width="2048" height="1073" loading="lazy">
 	</figure>
 
 	<!-- Leaders -->
 	<section id="leiers" class="wie-leaders">
 		<div class="wie-leaders__photo">
-			<img src="<?php echo $img( 'image.png' ); ?>" alt="Pierre en Elidese Strydom" width="345" height="377" loading="lazy">
+			<img src="<?php echo $img( 'image.webp' ); ?>" alt="Pierre en Elidese Strydom" width="345" height="377" loading="lazy">
 		</div>
 		<div class="wie-leaders__text glass">
 			<h2 class="section-heading section-heading--left"><span>VISIONÊRE LEIERS</span></h2>
@@ -98,7 +98,7 @@ $values = array(
 	</section>
 
 	<!-- Vision & mission -->
-	<section id="visie" class="wie-vm" style="--wie-vm-bg: url('<?php echo $img( '3.jpg' ); ?>');">
+	<section id="visie" class="wie-vm" style="--wie-vm-bg: url('<?php echo $img( '3.webp' ); ?>');">
 		<div class="vm-card glass">
 			<span class="vm-card__bar"></span>
 			<h2>VISIE</h2>
@@ -148,7 +148,7 @@ $values = array(
 		<h2 class="section-heading"><span>LEWENDE WOORD SE EMBLEEM VERDUIDELIK</span></h2>
 		<div class="emblem">
 			<div class="emblem__logo">
-				<img src="<?php echo lw_image( 'Lewende Woord Logo transparent.png' ); ?>" alt="Lewende Woord Kuruman embleem" width="1536" height="1024" loading="lazy">
+				<img src="<?php echo lw_image( 'Lewende Woord Logo transparent.webp' ); ?>" alt="Lewende Woord Kuruman embleem" width="1536" height="1024" loading="lazy">
 			</div>
 			<div class="emblem__text glass">
 				<p><strong>Die idee:</strong> Die embleem wys die Woord en die kruis. Die woorde is van die grafiese vorms geskei, sodat die embleem makliker herken word. Die kruis “omhels” die Woord, want die twee hoort onlosmaaklik saam. Die omhelsing dui op die “lewe” in die naam, op beweging en dinamika, en op eenheid, liefde en genade. Die kruis is nie staties nie – dit nooi mense om Jesus te ontmoet, die Weg, die Waarheid en die Lewe.</p>

@@ -9,9 +9,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LW_VERSION', '1.0.0' );
+define( 'LW_VERSION', '1.0.1' );
+
+/**
+ * Social media links (used by the footer icons and the Kontak Ons "Volg ons" block).
+ * Change them here and they update everywhere.
+ *
+ * @param string $network facebook | youtube | instagram.
+ * @return string URL.
+ */
+function lw_social_url( $network ) {
+	$urls = array(
+		'facebook'  => 'https://web.facebook.com/lewendewoordkuruman1',
+		'youtube'   => 'https://www.youtube.com/@lewendewoordkuruman',
+		'instagram' => 'https://www.instagram.com/lewendewoordkuruman?gwpx=c21kZWM2emp4Y3c1',
+	);
+	return isset( $urls[ $network ] ) ? $urls[ $network ] : '';
+}
 
 require_once get_template_directory() . '/inc/slideshow.php';
+require_once get_template_directory() . '/inc/forms.php';
+require_once get_template_directory() . '/inc/seo.php';
 
 /**
  * Theme supports.
@@ -98,16 +116,6 @@ function lw_assets() {
 			array( 'lw-lidmaatskap' ),
 			LW_VERSION
 		);
-		wp_enqueue_script(
-			'lw-kontak',
-			get_template_directory_uri() . '/assets/js/kontak.js',
-			array(),
-			LW_VERSION,
-			array(
-				'in_footer' => true,
-				'strategy'  => 'defer',
-			)
-		);
 	}
 
 	if ( is_page( 'bydrae' ) ) {
@@ -136,9 +144,12 @@ function lw_assets() {
 			array( 'lw-wie-is-ons' ),
 			LW_VERSION
 		);
+	}
+
+	if ( is_page( array( 'lidmaatskap', 'kontak-ons' ) ) ) {
 		wp_enqueue_script(
-			'lw-lidmaatskap',
-			get_template_directory_uri() . '/assets/js/lidmaatskap.js',
+			'lw-forms',
+			get_template_directory_uri() . '/assets/js/forms.js',
 			array(),
 			LW_VERSION,
 			array(

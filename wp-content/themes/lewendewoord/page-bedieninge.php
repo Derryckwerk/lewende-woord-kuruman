@@ -19,13 +19,13 @@ get_header();
 $ministries = array(
 	array(
 		'name'    => 'AANBIDDINGSPAN',
-		'photo'   => 'bedieninge/aanbiddingspan.jpg',
+		'photo'   => 'bedieninge/aanbiddingspan.webp',
 		'focus'   => '50% 45%',
 		'zoom'    => 1.7,
 		'origin'  => '55% 36%',
 		'contact' => 'Pierre Strydom',
 		'phone'   => '073 184 0891',
-		'avatar'  => 'diespan/Pierre Strydom.png',
+		'avatar'  => 'diespan/Pierre Strydom.webp',
 	),
 	array(
 		'name'    => 'DREAM TEAM',
@@ -33,7 +33,7 @@ $ministries = array(
 		'focus'   => '50% 58%',
 		'contact' => 'Johan & Tarien Strydom',
 		'phone'   => '078 474 0221',
-		'avatar'  => 'bedieninge/johanentarien.png',
+		'avatar'  => 'bedieninge/johanentarien.webp',
 	),
 	array(
 		'name'    => 'KINDERKERK',
@@ -42,25 +42,25 @@ $ministries = array(
 		'bright'  => 1.3,
 		'contact' => 'Stephan Roets',
 		'phone'   => '084 749 1195',
-		'avatar'  => 'diespan/Stephan Roets.png',
+		'avatar'  => 'diespan/Stephan Roets.webp',
 		'shift'   => '7%', // moves the person to the right inside the shape
 	),
 	array(
 		'name'    => 'JEUG',
-		'photo'   => 'bedieninge/jeug.jpg',
+		'photo'   => 'bedieninge/jeug.webp',
 		'focus'   => '50% 25%',
 		'contact' => 'Arno Janse van Rensburg',
 		'phone'   => '061 736 0076',
-		'avatar'  => 'diespan/Arno Janse van Rensburg.png',
+		'avatar'  => 'diespan/Arno Janse van Rensburg.webp',
 		'shift'   => '7%',
 	),
 	array(
 		'name'    => 'SELGROEPE',
-		'photo'   => 'bedieninge/sellgroep.jpeg',
+		'photo'   => 'bedieninge/sellgroep.webp',
 		'focus'   => '50% 40%',
 		'contact' => 'Kerkkantoor',
 		'phone'   => '073 526 2722',
-		'avatar'  => 'diespan/alltogether.png',
+		'avatar'  => 'diespan/alltogether.webp',
 	),
 	array(
 		'name'    => 'VROUEBEDIENING',
@@ -68,7 +68,7 @@ $ministries = array(
 		'focus'   => '50% 50%',
 		'contact' => 'Elzaan Janse van Rensburg',
 		'phone'   => '073 526 2722',
-		'avatar'  => 'diespan/Elzaan Janse van Rensburg.png',
+		'avatar'  => 'diespan/Elzaan Janse van Rensburg.webp',
 	),
 	array(
 		'name'    => 'MEDIASPAN',
@@ -76,7 +76,7 @@ $ministries = array(
 		'focus'   => '50% 40%',
 		'contact' => 'Stephan Roets',
 		'phone'   => '084 749 1195',
-		'avatar'  => 'diespan/Stephan Roets.png',
+		'avatar'  => 'diespan/Stephan Roets.webp',
 		'shift'   => '7%', // moves the person to the right inside the shape
 	),
 );
@@ -87,7 +87,7 @@ $phone_icon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fi
 <main class="site-main wie bed">
 
 	<!-- Hero -->
-	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'bedieninge/betrokke.jpg' ); ?>');">
+	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'bedieninge/betrokke.webp' ); ?>');">
 		<div class="wie-hero__inner">
 			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>RAAK BETROKKE</p>
 			<h1 class="wie-hero__title">BEDIENINGE</h1>

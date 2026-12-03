@@ -17,11 +17,11 @@ $img = function ( $file ) {
 
 // name, role, phone, email, photo file.
 $team = array(
-	array( 'Pierre Strydom', 'Pastoor / Mannebediening / Aanbidding', '073 184 0891', 'pierre@lewendewoordkur.com', 'Pierre Strydom.png' ),
-	array( 'Elidese Strydom', 'Vrouebediening', '084 252 9491', 'elidese@lewendewoordkur.com', 'Elidese Strydom.png' ),
-	array( 'Arno Janse van Rensburg', 'Jeugpastoor / Living Youth', '061 736 0076', 'livingyouth@lewendewoordkur.com', 'Arno Janse van Rensburg.png' ),
-	array( 'Elzaan Janse van Rensburg', 'Sekretaresse', '073 526 2722', 'admin@lewendewoordkur.com', 'Elzaan Janse van Rensburg.png' ),
-	array( 'Stephan Roets', 'Kinderbediening / Tegnies', '084 749 1195', 'kruiskids@lewendewoordkur.com', 'Stephan Roets.png' ),
+	array( 'Pierre Strydom', 'Pastoor / Mannebediening / Aanbidding', '073 184 0891', 'pierre@lewendewoordkur.com', 'Pierre Strydom.webp' ),
+	array( 'Elidese Strydom', 'Vrouebediening', '084 252 9491', 'elidese@lewendewoordkur.com', 'Elidese Strydom.webp' ),
+	array( 'Arno Janse van Rensburg', 'Jeugpastoor / Living Youth', '061 736 0076', 'livingyouth@lewendewoordkur.com', 'Arno Janse van Rensburg.webp' ),
+	array( 'Elzaan Janse van Rensburg', 'Sekretaresse', '073 526 2722', 'admin@lewendewoordkur.com', 'Elzaan Janse van Rensburg.webp' ),
+	array( 'Stephan Roets', 'Kinderbediening / Tegnies', '084 749 1195', 'kruiskids@lewendewoordkur.com', 'Stephan Roets.webp' ),
 );
 
 $phone_icon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>';
@@ -31,7 +31,7 @@ $mail_icon  = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fi
 <main class="site-main wie span">
 
 	<!-- Hero -->
-	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'home/Sunrise Cross Over Misty Mountains.png' ); ?>');">
+	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'home/Sunrise Cross Over Misty Mountains.webp' ); ?>');">
 		<div class="wie-hero__inner">
 			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>KOM KUIER GERUS!</p>
 			<h1 class="wie-hero__title">DIE VOLTYDSE SPAN</h1>
@@ -84,7 +84,7 @@ $mail_icon  = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fi
 	<!-- Group photo -->
 	<section class="together">
 		<figure class="together__frame">
-			<img src="<?php echo $img( 'alltogether.png' ); ?>" alt="Die Lewende Woord Kuruman-span saam" width="751" height="500" loading="lazy">
+			<img src="<?php echo $img( 'alltogether.webp' ); ?>" alt="Die Lewende Woord Kuruman-span saam" width="751" height="500" loading="lazy">
 			<figcaption>Een in liefde. Een in hart. Een in doel.</figcaption>
 		</figure>
 	</section>

@@ -19,7 +19,7 @@ $lw_slides = lw_get_slideshow_ids();
 	<section class="hero">
 		<div class="hero__copy">
 			<h1 class="hero__title"><span class="hero__dot" aria-hidden="true"></span>WELKOM</h1>
-			<p class="hero__tagline">Een in <span class="script">liefde.</span> Een in <span class="script">hart.</span> Een in <span class="script">doel.</span></p>
+			<p class="hero__tagline">Een in <span class="script">liefde.</span> Een in <span class="script">hart.</span> <span class="hero__tagline-last">Een in <span class="script">doel.</span></span></p>
 
 			<div class="glass intro">
 				<p><strong>Lewende Woord</strong> is ’n Vernuwingsgemeente. Ons streef om eensgesind te wees - een in Liefde, een in Hart en een in Doel (Fil 2:2).</p>
@@ -27,13 +27,9 @@ $lw_slides = lw_get_slideshow_ids();
 			</div>
 
 			<div class="hero__actions">
-				<a class="btn btn--teal" href="#">
+				<a class="btn btn--teal" href="<?php echo esc_url( home_url( '/wie-is-ons/' ) ); ?>">
 					<span class="roundicon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
 					ONTDEK MEER
-				</a>
-				<a class="btn btn--outline" href="#">
-					<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 8h14v10H5V10Zm2 2v2h2v-2H7Zm4 0v2h2v-2h-2Zm4 0v2h2v-2h-2Zm-8 4v2h2v-2H7Zm4 0v2h2v-2h-2Z"/></svg>
-					BEPLAN JOU BESOEK
 				</a>
 			</div>
 		</div>
@@ -95,7 +91,7 @@ $lw_slides = lw_get_slideshow_ids();
 					<p>Wees deel van ons gemeente</p>
 					<span class="card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 12h12m-5-5 5 5-5 5"/></svg></span>
 				</a>
-				<a class="glass card" href="#">
+				<a class="glass card" href="<?php echo esc_url( home_url( '/lidmaatskap/' ) ); ?>">
 					<svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><circle cx="24" cy="12" r="5"/><circle cx="9" cy="19" r="4"/><circle cx="39" cy="19" r="4"/><path d="M14 40v-6a10 10 0 0 1 20 0v6H14Z"/><path d="M2 36v-4a7 7 0 0 1 9-6m35 10v-4a7 7 0 0 0-9-6"/></g></svg>
 					<span class="card__line"></span>
 					<h3>SKAKEL IN</h3>
@@ -105,7 +101,7 @@ $lw_slides = lw_get_slideshow_ids();
 			</div>
 		</div>
 
-		<aside class="service" style="--lw-service-bg: url('<?php echo lw_image( 'home/Sunrise Cross Over Misty Mountains.png' ); ?>');">
+		<aside class="service" style="--lw-service-bg: url('<?php echo lw_image( 'home/Sunrise Cross Over Misty Mountains.webp' ); ?>');">
 			<h2 class="service__title">SONDAGDIENS</h2>
 			<span class="service__line" aria-hidden="true"></span>
 			<p class="service__time">09:30</p>

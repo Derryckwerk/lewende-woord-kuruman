@@ -47,11 +47,13 @@ $hero_url = $hero_id ? wp_get_attachment_image_url( $hero_id, 'full' ) : '';
 	<!-- Form + slideshow -->
 	<section class="lid-grid">
 
-		<div class="lid-form glass">
+		<div id="vorm" class="lid-form glass">
 			<h2 class="section-heading section-heading--left"><span>LIDMAATSKAP-VORM</span></h2>
 			<p class="lid-form__intro">Vul die vorm hieronder in om deel te word van ons gemeente. Sodra ons jou vorm ontvang het, stuur ons vir jou ’n bevestigings-e-pos.</p>
 
-			<form id="lid-form" class="form" novalidate>
+			<?php list( $lw_state, $lw_msg ) = lw_form_status( 'lidmaatskap' ); ?>
+			<form id="lid-form" class="form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate>
+				<?php lw_form_fields( 'lidmaatskap' ); ?>
 
 				<fieldset class="form__group">
 					<legend>Oor jou</legend>
@@ -125,6 +127,7 @@ $hero_url = $hero_id ? wp_get_attachment_image_url( $hero_id, 'full' ) : '';
 					</button>
 				</div>
 
+				<p class="form__status<?php echo $lw_state ? ' is-' . esc_attr( $lw_state ) : ''; ?>" role="status" aria-live="polite"<?php echo $lw_state ? '' : ' hidden'; ?>><?php echo esc_html( $lw_msg ); ?></p>
 			</form>
 		</div>
 

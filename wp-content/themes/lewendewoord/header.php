@@ -28,12 +28,12 @@ $lw_menu = array(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <?php wp_head(); ?>
 </head>
-<body <?php body_class(); ?> style="--lw-bg: url('<?php echo lw_image( 'home/Sunlit Teal Forest Bokeh.png' ); ?>');">
+<body <?php body_class(); ?> style="--lw-bg: url('<?php echo lw_image( 'home/Sunlit Teal Forest Bokeh.webp' ); ?>');">
 <?php wp_body_open(); ?>
 
 <header class="site-header">
 	<a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Lewende Woord Kuruman">
-		<img class="brand__logo" src="<?php echo lw_image( 'Lewende Woord Logo transparent no words.png' ); ?>" alt="" width="1536" height="724">
+		<img class="brand__logo" src="<?php echo lw_image( 'Lewende Woord Logo transparent no words.webp' ); ?>" alt="" width="1536" height="724">
 		<span class="brand__name">LEWENDE WOORD<small>KURUMAN</small></span>
 	</a>
 

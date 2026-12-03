@@ -22,7 +22,7 @@ $bank = array(
 <main class="site-main wie bydrae">
 
 	<!-- Hero -->
-	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'bydrae/bydrae.png' ); ?>');">
+	<section class="wie-hero" style="--wie-hero-bg: url('<?php echo lw_image( 'bydrae/bydrae.webp' ); ?>');">
 		<div class="wie-hero__inner">
 			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>SAAI IN DIE KONINKRYK IN</p>
 			<h1 class="wie-hero__title">BYDRAE</h1>

@@ -184,3 +184,11 @@
 	.lid-form { padding: 26px 20px; }
 	.form__row, .form__row--phone { grid-template-columns: 1fr; }
 }
+
+/* ---------- Form messages + spam trap ---------- */
+.form__status { margin: 0; padding: 14px 18px; border-left: 3px solid var(--gold); border-radius: 0 12px 12px 0; background: rgba(0, 25, 42, 0.4); font-size: 14.5px; line-height: 1.55; }
+.form__status.is-ok { border-left-color: #5fd38d; }
+.form__status.is-error { border-left-color: var(--red); }
+.form__status[hidden] { display: none; }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form .btn[disabled] { opacity: 0.7; cursor: wait; }

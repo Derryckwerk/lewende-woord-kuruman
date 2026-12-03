@@ -31,5 +31,61 @@
 .primary-nav a { padding-top: 14px; padding-bottom: 14px; }
 .copy, .ministry__phone, .chips a { min-height: 44px; }
 
+/* Homepage: slideshow sits underneath the ONTDEK MEER button (not above the welcome text) */
+.hero .hero__copy { grid-row: 1; }
+.hero .slideshow { grid-row: 2; }
+.lid-gallery .slideshow { grid-row: auto; }
+
+/* Wie is Ons order on phones:
+   hero > first photo > LEWENDE WOORD KURUMAN box > visionary leaders > wide photo > the rest */
+.wie-intro .photo--tall { order: -1; }
+.wie .photo--wide { order: 1; }
+.wie > .wie-vm,
+.wie > .wie-creed,
+.wie > .wie-values,
+.wie > .wie-emblem,
+.wie > .wie-contact { order: 2; }
+
+/* Homepage: WELKOM (with its red dot) is as wide as the text box underneath it */
+.hero__title {
+	padding-left: 24px;
+	font-size: calc((94vw - 24px) / 4.5);
+	text-align: left;
+}
+
+/* Homepage tagline centred: "Een in liefde. Een in hart." on line one, "Een in doel." on line two */
+.hero__tagline { text-align: center; }
+.hero__tagline-last { display: block; }
+
+/* Kontak Ons: small gold line (with red dot) and heading centred; heading as wide as the box below */
+.k-hero__copy .eyebrow { display: flex; justify-content: center; }
+.k-hero__title {
+	font-size: calc(94vw / 6.95);
+	text-align: center;
+	letter-spacing: 0.05em;
+	margin-bottom: 14px;
+}
+
+/* Lidmaatskap: slideshow above the form, verse stays below it */
+.lid-gallery { display: contents; }
+.lid-gallery .slideshow { order: -1; }
+.lid-gallery .verse { order: 1; }
+
+/* Kontak Ons: BEL ONS and STUUR 'N E-POS side by side with smaller text */
+.k-hero__actions { flex-wrap: nowrap; gap: 10px; }
+.k-hero__actions .btn {
+	flex: 1 1 0;
+	min-width: 0;
+	justify-content: center;
+	gap: 6px;
+	padding: 12px 8px;
+	font-size: 13.5px;
+	letter-spacing: 0.01em;
+	white-space: nowrap;
+}
+.k-hero__actions .btn .icon { width: 16px; height: 16px; flex: none; }
+.k-hero__actions .btn .roundicon { width: 24px; height: 24px; flex: none; }
+.k-hero__actions .btn .roundicon svg { width: 13px; height: 13px; }
+
 /* the sticky/hover lifts feel odd under a thumb */
 .ministry:hover, .member:hover, .card:hover, .value:hover, .k-card:hover, .creed__item:hover { transform: none; }
